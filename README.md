@@ -1,4 +1,4 @@
-Inventario: (CRUD) DE ITENS DE UM INVENTÁRIO. Spring boot + Angular 
+Inventario: (CRUD) DE ITENS DE UM INVENTÁRIO.
 
 
 
