@@ -1,4 +1,6 @@
-Inventario: (CRUD) DE ITENS DE UM INVENTÁRIO.
+Inventario: (CRUD) DE ITENS
+
+
 
 
 
