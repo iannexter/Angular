@@ -1,5 +1,4 @@
-Inventario: (CRUD) DE UM INVENTÁRIO DE ITENS. Angular
-
+Inventario: (CRUD) DE UM INVENTÁRIO DE ITENS.
 
 
 
