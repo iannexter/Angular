@@ -1,4 +1,4 @@
-Inventario: (CRUD) DE UM INVENTÁRIO DE ITENS. Angular + Spring
+Inventario: (CRUD) DE UM INVENTÁRIO DE ITENS.
 
 
 
