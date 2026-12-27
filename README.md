@@ -1,4 +1,4 @@
-Inventario:
+Inventario: CRUD de uma lista de itens
 
 
 
