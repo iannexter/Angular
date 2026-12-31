@@ -1,4 +1,4 @@
-Inventario: CRUD de uma lista de itens. Angular + Spring
+Inventario: CRUD de uma lista de itens.
 
 
 
